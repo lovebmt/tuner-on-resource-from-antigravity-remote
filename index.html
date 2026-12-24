@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VieNeu-TTS v3 Turbo — Nghe thử giọng tiếng Việt</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --badge: #2563eb;
+      --badge-text: #eff6ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --badge: #dbeafe;
+        --badge-text: #1d4ed8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin: 0 0 6px; }
+    .sub { color: var(--muted); font-size: 0.875rem; margin: 0 0 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; }
+    .badge {
+      background: var(--badge);
+      color: var(--badge-text);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .meta { color: var(--muted); font-size: 0.8rem; }
+    .quote {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin: 0 0 12px;
+      padding-left: 10px;
+      border-left: 2px solid var(--border);
+    }
+    audio { width: 100%; height: 44px; display: block; }
+    .links {
+      margin-top: 8px;
+      display: flex;
+      gap: 14px;
+      font-size: 0.8rem;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    @media (prefers-color-scheme: light) { a { color: #2563eb; } }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; color: var(--muted); font-size: 0.78rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>VieNeu-TTS v3 Turbo — Mẫu giọng tiếng Việt</h1>
+    <p class="sub">Chạy ONNX CPU (không cần GPU) · Bản gốc 48 kHz · Giấy phép Apache-2.0</p>
+
+    <div class="card">
+      <div class="row">
+        <div class="title"><span class="badge">Bắc</span> ⭐ Hải Đăng</div>
+        <div class="meta">Nam · Tự nhiên + [cười] · 9.28s</div>
+      </div>
+      <p class="quote">"[cười] Xin chào các bạn! Hôm nay mình đang chạy thử VieNeu TTS v3 Turbo ngay trên CPU. Giọng đọc 48 kilohertz nghe rất tự nhiên và mượt mà đúng không nào?"</p>
+      <audio controls playsinline preload="metadata" src="./audio/01_bac_hai_dang.mp3"></audio>
+      <div class="links">
+        <a href="./audio/01_bac_hai_dang.mp3">Mở file MP3</a>
+        <a href="./audio/wav_48khz/01_bac_tu_nhien_cam_xuc.wav">Tải WAV 48 kHz</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <div class="title"><span class="badge">Nam</span> ⭐ Thùy Dung</div>
+        <div class="meta">Nữ · Tin tức / TikTok · 8.08s</div>
+      </div>
+      <p class="quote">"Chào cả nhà! Nếu bạn đang tìm một công cụ tạo giọng nói tiếng Việt miễn phí để làm video TikTok và YouTube Shorts, hãy thử ngay VieNeu TTS v3 Turbo nhé!"</p>
+      <audio controls playsinline preload="metadata" src="./audio/02_nam_thuy_dung.mp3"></audio>
+      <div class="links">
+        <a href="./audio/02_nam_thuy_dung.mp3">Mở file MP3</a>
+        <a href="./audio/wav_48khz/02_nam_tin_tuc_tiktok.wav">Tải WAV 48 kHz</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <div class="title"><span class="badge">Trung</span> ⭐ Quang Sơn</div>
+        <div class="meta">Nam · Tự nhiên + Việt–Anh · 11.52s</div>
+      </div>
+      <p class="quote">"Trời hôm nay thật mát mẻ. Mô hình này hỗ trợ cả giọng miền Bắc, miền Trung và miền Nam, lại có thể đọc xen kẽ tiếng Anh như AI, API và TikTok rất trôi chảy."</p>
+      <audio controls playsinline preload="metadata" src="./audio/03_trung_quang_son.mp3"></audio>
+      <div class="links">
+        <a href="./audio/03_trung_quang_son.mp3">Mở file MP3</a>
+        <a href="./audio/wav_48khz/03_trung_tu_nhien.wav">Tải WAV 48 kHz</a>
+      </div>
+    </div>
+
+    <footer>
+      Model: <a href="https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo">pnnbao-ump/VieNeu-TTS-v3-Turbo</a> ·
+      Repo: <a href="https://github.com/lovebmt/tuner-on-resource-from-antigravity-remote">GitHub</a>
+    </footer>
+  </div>
+
+  <script>
+    const players = Array.from(document.querySelectorAll('audio'));
+    players.forEach((p) => {
+      p.addEventListener('play', () => {
+        players.forEach((o) => { if (o !== p && !o.paused) o.pause(); });
+      });
+    });
+  </script>
+</body>
+</html>
